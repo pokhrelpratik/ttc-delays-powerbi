@@ -1,6 +1,6 @@
 # TTC Subway Delays 2021–2023 (Power BI)
 
-![Overview page](charts/overview.png)
+![Overview page](overview.png)
 
 **Question:** Where and when does the Toronto subway lose the most time, and is it getting better or worse?
 
@@ -32,11 +32,11 @@
 - **18% of delays cause 52% of lost minutes.** Only 18.3% of real delays last 10+ minutes, but they account for 52.2% of all delay minutes. My earlier analysis of 2024–25 data found the same pattern (51.4%), so this holds over 5 years.
 - **Eglinton is the worst station 5 years running.** 7,275 minutes lost (3.7% of all), #1 in 2021–23 and again in 2024–25. Finch (6,524) and Kennedy BD (5,866) follow.
 
-  ![Station detail](charts/station_detail.png)
+  ![Station detail](station_detail.png)
 
 - **Real delays spike when service starts and in the afternoon rush.** Sunday 8 AM, when Sunday service opens, is the single worst hour (340 real delays over 3 years). Weekday 6 AM openings reach 226–269 and 3–6 PM reaches 205–288. 10 PM logs the most incidents overall, but about 75% of those are 0-minute log entries, not real delays.
 
-  ![When delays happen](charts/when.png)
+  ![When delays happen](when.png)
 
 - **Delays are getting longer.** Delay minutes jumped 36.6% in 2022, then fell 6.7% in 2023, but the share of delays lasting 10+ minutes rose every year (15.5% → 18.3% → 20.7%). Incidents per day went from 44.8 to 62.9.
 
@@ -54,4 +54,4 @@
 ## Files
 - `ttc_2021_2023_delays.pbix` – Power BI report
 - `Line_Map.csv` – mapping table used to clean the Line column
-- `charts/` – screenshots of the report pages
+- `overview.png`, `when.png`, `station_detail.png` – screenshots of the report pages
